@@ -1,0 +1,32 @@
+# JavaScript ES6+ Practice 🚀
+
+This repository contains practice examples of modern JavaScript (ES6+) concepts.  
+Each file demonstrates important features with simple and clean code.
+
+## 📌 Topics Covered
+- ✅ Object & Array Destructuring
+- ✅ Default Parameters
+- ✅ Spread & Rest Operators
+- ✅ Array Methods:
+  - `map`
+  - `filter`
+  - `find`
+  - `some`
+  - `every`
+  - `includes`
+  - `indexOf`
+  - `findIndex`
+
+## 📂 Files
+- **destructuring.js** → Examples of object, array, and nested destructuring.
+- **spread-rest-default.js** → Examples of spread operator, rest operator, and default parameters.
+- **array-methods.js** → Examples of ES6 array helper methods.
+
+## 🎯 Purpose
+This repo is for:
+- Practicing JavaScript ES6+ features
+- Quick revision before interviews
+- Sharing knowledge with others
+
+---
+💡 Feel free to fork this repo and add more ES6+ examples!
